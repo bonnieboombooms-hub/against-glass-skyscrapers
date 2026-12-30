@@ -1,0 +1,17 @@
+{
+  "name": "Against Glass Skyscrapers",
+  "short_name": "Against Glass Skyscrapers",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "/assets/integration-2ca9abbfc5fe.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
