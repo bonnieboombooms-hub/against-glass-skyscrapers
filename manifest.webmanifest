@@ -1,17 +1,30 @@
 {
-  "name": "Against Glass Skyscrapers",
-  "short_name": "Against Glass Skyscrapers",
-  "start_url": "/",
-  "scope": "/",
+  "background_color": "#0d1b24",
+  "description": "A takedown site arguing that glass skyscrapers are ugly and soulless.",
   "display": "standalone",
-  "background_color": "#111111",
-  "theme_color": "#111111",
   "icons": [
     {
-      "src": "/assets/integration-2ca9abbfc5fe.webp",
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "assets/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
       "sizes": "512x512",
-      "type": "image/webp",
-      "purpose": "any"
+      "src": "assets/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "assets/icon-512.png",
+      "type": "image/png"
     }
-  ]
+  ],
+  "name": "Against Glass Skyscrapers",
+  "scope": "/",
+  "short_name": "Against Glass",
+  "start_url": "/",
+  "theme_color": "#0d1b24"
 }

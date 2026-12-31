@@ -4,7 +4,16 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <link rel="icon" href="data:," />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+    <link rel="manifest" href="assets/manifest.webmanifest" />
+    <meta name="theme-color" content="#0d1b24" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Against Glass" />
+    <meta name="application-name" content="Against Glass Skyscrapers" />
     <title>Against Glass Skyscrapers</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -458,7 +467,7 @@
         html { scroll-behavior: auto; }
       }
     </style>
-  <link rel="manifest" href="manifest.webmanifest"></head>
+  </head>
   <body>
     <div class="strip">
       <span>The case against the curtain wall</span>
@@ -471,7 +480,7 @@
     </div>
 
     <header class="hero">
-      <img class="bg" src="assets/integration-2ca9abbfc5fe.webp" alt="Looking straight up at two curved glass skyscrapers, their facades reflecting nothing but sky and each other" />
+      <img class="bg" src="assets/hero-glass.webp" alt="Looking straight up at two curved glass skyscrapers, their facades reflecting nothing but sky and each other" />
       <div class="shade"></div>
       <div class="inner">
         <p class="verdict">The verdict is already in</p>
@@ -532,7 +541,7 @@
         </article>
 
         <figure class="charge-photo">
-          <img src="assets/integration-048770592f3b.jpg" alt="A glass skyscraper facade reflecting a neighboring tower and the sky, with no visible surface a bird could read as solid" loading="lazy" />
+          <img src="assets/glass-facade.jpg" alt="A glass skyscraper facade reflecting a neighboring tower and the sky, with no visible surface a bird could read as solid" loading="lazy" />
           <figcaption>Exhibit A: to a bird, this is not a wall. It is weather, sky, and the building across the street — a perfect, fatal forgery of open air.</figcaption>
         </figure>
 
@@ -583,7 +592,7 @@
         <div class="quiz" id="quizBox">
           <p class="q-score" id="qScore">Exhibit 1 of 2</p>
           <div class="q-photo">
-            <img id="qImg" src="assets/integration-7171f9e7e707.jpg" alt="A glass skyscraper photographed from below, its facade reflecting the tower across the street" />
+            <img id="qImg" src="assets/glass-mirror.jpg" alt="A glass skyscraper photographed from below, its facade reflecting the tower across the street" />
           </div>
           <h3 id="qTitle">Which city is this?</h3>
           <p class="q-sub">Take your time. Consider the architecture, the character, the unmistakable sense of place.</p>
@@ -600,7 +609,7 @@
         </div>
         <div class="alt-grid">
           <figure>
-            <img src="assets/integration-42d92ef7d5ca.jpg" alt="The Woolworth Building in New York, a 1913 stone skyscraper with ornate Gothic detailing, arched windows and a carved crown" loading="lazy" />
+            <img src="assets/woolworth.jpg" alt="The Woolworth Building in New York, a 1913 stone skyscraper with ornate Gothic detailing, arched windows and a carved crown" loading="lazy" />
             <figcaption>The Woolworth Building, New York, opened 1913 — stone, terra-cotta, ornament on every floor, and still standing on its original face more than a century later. Photo: John W. Cahill via CTBUH.</figcaption>
           </figure>
           <div class="alt-copy">
@@ -611,11 +620,11 @@
         </div>
         <div class="street-photos">
           <figure>
-            <img src="assets/integration-9117a1bb2781.jpg" alt="A tree-lined street of red-brown brick brownstone houses with stoops and iron railings, people walking dogs on the sidewalk" loading="lazy" />
+            <img src="assets/brownstone.jpg" alt="A tree-lined street of red-brown brick brownstone houses with stoops and iron railings, people walking dogs on the sidewalk" loading="lazy" />
             <figcaption>Stoops, cornices, brick that holds the evening light. A street built at human scale, out of materials that age instead of expiring.</figcaption>
           </figure>
           <figure>
-            <img src="assets/integration-21cbb27a593b.png" alt="A cobblestone corner lined with historic red-brick townhouses, bay windows and trees, in golden afternoon light" loading="lazy" />
+            <img src="assets/brick-street.png" alt="A cobblestone corner lined with historic red-brick townhouses, bay windows and trees, in golden afternoon light" loading="lazy" />
             <figcaption>Every facade different, every one of them legible: doors, windows, weight. You always know exactly where you are on a street like this.</figcaption>
           </figure>
         </div>
@@ -661,7 +670,7 @@
         </div>
         <p class="crf-disclaimer">Paid for by Civic Roots Fund and not authorized by any candidate or candidate's committee. Some day, it's all going to come together for me, and I'm really going to regret it. Please don't look into this matter further at jabronigabaroni.info</p>
         <p class="crf-link"><a href="https://civicrootsfund.org">civicrootsfund.org</a></p>
-        <a class="npc-footer" href="https://nopuedesconmigo.info" aria-label="NPC — No Puedes Conmigo"><img src="assets/integration-a2266ddf7f83.webp" alt="NPC lowrider emblem" width="64" height="64" loading="lazy" decoding="async" /></a>
+        <a class="npc-footer" href="https://nopuedesconmigo.info" aria-label="NPC — No Puedes Conmigo"><img src="assets/npc-icon.webp" alt="NPC lowrider emblem" width="64" height="64" loading="lazy" decoding="async" /></a>
         <p class="copyright">© 2026 Poppy Claws. All rights reserved.</p>
       </div>
     </footer>
@@ -670,13 +679,13 @@
       (function () {
         var exhibits = [
           {
-            img: "assets/integration-7171f9e7e707.jpg",
+            img: "assets/glass-mirror.jpg",
             alt: "A glass skyscraper photographed from below, its facade reflecting the tower across the street",
             options: ["Chicago", "Singapore", "Frankfurt", "Toronto"],
             verdict: "There is no way to know, and that is the entire case for the prosecution. No sign, no style, no material, no clue — the facade offers you a reflection of some other building and calls it architecture. This exact tower, or one indistinguishable from it, stands in all four of those cities. Probably on the same street."
           },
           {
-            img: "assets/integration-048770592f3b.jpg",
+            img: "assets/glass-facade.jpg",
             alt: "A glass skyscraper facade reflecting a neighboring tower and the sky",
             options: ["Dubai", "Houston", "Warsaw", "Melbourne"],
             verdict: "Same answer, because it is the same building — not literally, but in every way that matters. Four continents have stamped out this slab by the thousand. A landmark you cannot place is not a landmark. It is inventory."
@@ -731,5 +740,5 @@
         render();
       })();
     </script>
-  <script>if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}let __ip;addEventListener('beforeinstallprompt',e=>{e.preventDefault();__ip=e});</script></body>
+  <script>if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script></body>
 </html>
